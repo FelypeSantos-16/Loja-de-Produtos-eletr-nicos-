@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Felype de Sousa RM 565656</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>LOJA DO FELYPE</h1>
+
+    <form id="compraForm">
+        
+        <div>
+            <label for="nome">Nome do cliente:</label>
+            <input type="text" id="nome" name="nome_cliente" placeholder="Digite seu nome completo" required>
+        </div>
+
+        <div>
+            <label for="email">Digite o seu E-mail:</label>
+            <input type="email" id="email" name="email_cliente" required>
+        </div>
+
+        <div>
+            <label for="TipoCliente">Tipo de Cliente:</label>
+            <select name="TipoCliente" id="TipoCliente" required>
+                <option value="" disabled selected>Selecione o Tipo</option>
+                <option value="A">Cliente A</option>
+                <option value="B">Cliente B</option>
+                <option value="C">Cliente C</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="produto">Produto Apple:</label>
+            <select id="produto" name="produtoApple" required>
+                <option value="" disabled selected>Selecione um produto</option>
+                <option value="8999.99">MacBook Air M3 — R$ 8.999,99</option>
+                <option value="7499.0">iPhone 15 Pro — R$ 7.499,00</option>
+                <option value="6299.0">iPad Air 5ª Geração — R$ 6.299,00</option>
+                <option value="4499.9">Apple Watch Series 9 — R$ 4.499,90</option>
+                <option value="2499.9">AirPods Pro 2ª Geração — R$ 2.499,90</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="parcelas">Número de parcelas:</label>
+            <select id="parcelas" name="num_parcelas" required>
+                <option value="" disabled selected>Selecione as parcelas</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+            </select>
+        </div>
+
+        <div>
+            <button type="submit">Finalizar Compra</button>
+        </div>
+
+    </form>
+    
+    <hr>
+    <h2>Vendas Registradas</h2>
+    <table id="tabelaResultados">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Produto</th>
+                <th>Tipo Cliente</th>
+                <th>Parcelas</th>
+                <th>Preço Original</th>
+                <th>Desconto</th>
+                <th>Valor Final</th>
+                <th>Parcelamento</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
